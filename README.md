@@ -35,7 +35,7 @@ Project Team
 - S Sri Vishnu
 - Aashika S
 - Reka Ramasamy
-- Sowndharya S
+- Sowndharya M
 
 Institution: KPR Institute of Engineering and Technology
 
